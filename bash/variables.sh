@@ -278,6 +278,7 @@ avi_ova_url=$(jq -c -r '.sddc.avi.ova_url' $jsonFile)
 avi_pkg_url=$(jq -c -r '.sddc.avi.pkg_url' $jsonFile)
 avi_pkg_filename=$(basename "$(jq -c -r '.sddc.avi.pkg_url // ""' $jsonFile)")
 avi_jwt_token=$(jq -c -r '.sddc.avi.jwt_token' $jsonFile)
+avi_vmware_cloud_service=$(jq -c -r '.sddc.avi.vmware_cloud_service | if . == null then true else . end' $jsonFile)
 if [[ ${vcf_version_two_digit} == "9.1" ]]; then
   avi_version=$(jq -c -r '.sddc.avi.version' $jsonFile)
 fi
