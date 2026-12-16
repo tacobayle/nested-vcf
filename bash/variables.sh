@@ -522,3 +522,15 @@ blueprint_apps_watcher_namespace=$(jq -c -r '.blueprint_apps.watcher_namespace' 
 blueprint_apps_image=$(jq -c -r '.blueprint_apps.image' $jsonFile)
 blueprint_apps_debounce=$(jq -c -r '.blueprint_apps.debounce_seconds' $jsonFile)
 blueprint_apps_resync=$(jq -c -r '.blueprint_apps.resync_seconds' $jsonFile)
+#
+# labweb_*
+#
+labweb_enabled=$(jq -c -r '.sddc.k8s.labweb.enabled // false' $jsonFile)
+labweb_namespace=$(jq -c -r '.labweb.namespace' $jsonFile)
+labweb_replicas=$(jq -c -r '.labweb.replicas' $jsonFile)
+labweb_port=$(jq -c -r '.labweb.port' $jsonFile)
+labweb_health_path=$(jq -c -r '.labweb.health_path' $jsonFile)
+labweb_nodeport=$(jq -c -r '.labweb.node_port' $jsonFile)
+labweb_image_file=$(jq -c -r '.labweb.image_file' $jsonFile)
+labweb_upstream_image=$(jq -c -r '.labweb.upstream_image' $jsonFile)
+labweb_harbor_project=$(jq -c -r '.labweb.harbor_project' $jsonFile)

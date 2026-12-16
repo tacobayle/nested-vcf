@@ -4,6 +4,16 @@
     "memory": 4096,
     "disk": "40G"
   },
+  "labweb": {
+    "namespace": "labweb",
+    "replicas": 2,
+    "port": 80,
+    "health_path": "/",
+    "node_port": 30080,
+    "image_file": "dev-lab-web_1.4.tar",
+    "upstream_image": "tacobayle/dev-lab-web:1.4",
+    "harbor_project": "registry"
+  },
   "org_folders": [".kube", "gitops", "wireguard", "yaml-files"],
   "K8s_version_short": "v1.35",
   "folders_to_copy": ["bash", "json", "templates", "html"],
