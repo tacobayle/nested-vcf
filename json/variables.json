@@ -10,7 +10,7 @@
     "port": 80,
     "health_path": "/",
     "node_port": 30080,
-    "image_file": "dev-lab-web_1.4.tar",
+    "image_file": "dev-lab-web_1.4.tar.gz",
     "upstream_image": "tacobayle/dev-lab-web:1.4",
     "harbor_project": "registry"
   },
