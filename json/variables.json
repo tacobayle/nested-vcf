@@ -481,7 +481,8 @@
     "cluster_issuer_name": "vault-issuer",
     "vault_approle_name": "cert-manager-k8s",
     "vault_policy_name": "cert-manager-k8s",
-    "vault_pki_role_name": "k8s-cert-manager"
+    "vault_pki_role_name": "k8s-cert-manager",
+    "vault_pki_role_max_ttl": "9000h"
   },
   "git": {
     "chart_version": "12.7.0",
@@ -492,6 +493,8 @@
     "admin_user": "gitea_admin",
     "repo_name": "gitops",
     "tls_secret_name": "git-tls",
+    "cert_duration": "8760h",
+    "cert_renew_before": "720h",
     "gateway_name": "gw-git",
     "chart_file": "gitea-12.7.0.tgz",
     "image_file": "gitea_1.27.0-rootless.tar",
